@@ -6,7 +6,7 @@ YouTube Music must be available in your country.
 
 Click on the "earth icon" in top-right of the application, select "YT Music".
 
-![](https://github.com/harmonoid/harmonoid/blob/assets/staged/web/play-url-ytmusic.png)
+![](https://github.com/harmonoid/harmonoid/blob/assets/webp/web/play-url-ytmusic.webp)
 
 Currently, YouTube Music support works _well_ in terms of performance & features.
 Right now, you can:
@@ -21,24 +21,24 @@ Right now, you can:
 
 ### Browse artists
 
-![](https://github.com/harmonoid/harmonoid/blob/assets/staged/web/artist.png)
+![](https://github.com/harmonoid/harmonoid/blob/assets/webp/web/artist.webp)
 
 ### View albums
 
-![](https://github.com/harmonoid/harmonoid/blob/assets/staged/web/album.png)
+![](https://github.com/harmonoid/harmonoid/blob/assets/webp/web/album.webp)
 
 ### Search stuff
 
-![](https://github.com/harmonoid/harmonoid/blob/assets/staged/web/search.png)
+![](https://github.com/harmonoid/harmonoid/blob/assets/webp/web/search.webp)
 
 ### Play playlists
 
-![](https://github.com/harmonoid/harmonoid/blob/assets/staged/web/playlist.png)
+![](https://github.com/harmonoid/harmonoid/blob/assets/webp/web/playlist.webp)
 
 
 ### Get recommendations
 
-![](https://github.com/harmonoid/harmonoid/blob/assets/staged/web/recommendations.png)
+![](https://github.com/harmonoid/harmonoid/blob/assets/webp/web/recommendations.webp)
 
 ### Watch on website
 
