@@ -1,1 +1,1 @@
-Welcome to the harmonoid wiki!
+There's nothing here.
