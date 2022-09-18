@@ -5,7 +5,7 @@ This is the privacy policy for version of [Harmonoid](https://github.com/harmono
 ## User Data Collection
 
 [Harmonoid](https://github.com/harmonoid/harmonoid) does not collect or retain any user data.
-There is no such implementation inside project's source code that can be used to identify an user.
+There is no such implementation inside project's source code that can be used to identify or track a particular user.
 
 ## Device Permissions
 
