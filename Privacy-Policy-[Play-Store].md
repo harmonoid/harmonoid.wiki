@@ -48,4 +48,4 @@ This privacy policy may be changed in future, as felt necessary. You are free to
 
 <hr>
 
-This privacy policy was last modified on September 09, 2022.
+This privacy policy was last modified on September 19, 2022.
