@@ -13,10 +13,9 @@ There is no such implementation inside project's source code that can be used to
 
 - [Harmonoid](https://github.com/harmonoid/harmonoid) requires access to the user's device storage for building music library & displaying available music in group of albums, artists, genres & tracks.
 - This includes an indexing process, which involves searching for music & audio files throughout the directories selected by the user. By default, [Harmonoid](https://github.com/harmonoid/harmonoid) only looks for music on your local storage.
-- On Android 10 or higher, [Harmonoid](https://github.com/harmonoid/harmonoid) can only access music files on your device, due to restrictions by Google Play & stricter Android permissions system. Below Android 10, Harmonoid can technically access/index any file on your storage. This however, does not indicate that Harmonoid will attempt to read/change/delete any given file on your file system. [Harmonoid](https://github.com/harmonoid/harmonoid) will still only just index music & audio files.
+- On Android 11 or higher, [Harmonoid](https://github.com/harmonoid/harmonoid) can only access music files on your device, due to restrictions by Google Play & stricter Android permissions system. Below Android 10, Harmonoid can technically access/index any file on your storage. This, however, does not indicate that Harmonoid will attempt to read/change/delete any given file on your file system. [Harmonoid](https://github.com/harmonoid/harmonoid) will still only just index music & audio files.
 - No files are modified or deleted from user's storage, unless user explicitly performs a delete operation within application's UI.
 - The user can specific multiple directories where application looks for music. In this way, selected folders can be avoided from ever being read/traversed.
-- Optionally, users may give persistent permissions to a directory on their storage, which will give [Harmonoid](https://github.com/harmonoid/harmonoid) ability to read `.LRC` files having same name as music file & optionally load fallback album arts _e.g._ `cover.jpg`, `Folder.jpg` etc.
 - Application saves it's cache inside a private directory named `.Harmonoid` inside it's local directory.
   - Generally speaking, this cache directory may be located at `/storage/emulated/0/Android/data/com.alexmercerind.harmonoid/files`.
   - This includes:
