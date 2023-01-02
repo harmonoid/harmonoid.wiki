@@ -1,15 +1,13 @@
-## Privacy Policy
-
 This is the privacy policy for version of [Harmonoid](https://github.com/harmonoid/harmonoid) available on the [Google Play Store](https://play.google.com/store/apps/details?id=com.alexmercerind.harmonoid&hl=en&gl=US).
 
-## User Data Collection
+### User Data Collection
 
 [Harmonoid](https://github.com/harmonoid/harmonoid) does not collect or retain any user data.
 There is no such implementation inside project's source code that can be used to identify or track a particular user.
 
-## Device Permissions
+### Device Permissions
 
-### Storage
+#### Storage
 
 - [Harmonoid](https://github.com/harmonoid/harmonoid) requires access to the user's device storage for building music library & displaying available music in group of albums, artists, genres & tracks.
 - This includes an indexing process, which involves searching for music & audio files throughout the directories selected by the user. By default, [Harmonoid](https://github.com/harmonoid/harmonoid) only looks for music on your local storage.
@@ -33,18 +31,18 @@ There is no such implementation inside project's source code that can be used to
 - This cannot be used to identify/track the user, their information or any other personal data.
 - If the user sets a dedicated `.LRC` file for a track, from the local storage, no query is made for fetching lyrics.
 
-### Notifications
+#### Notifications
 
 - App may require notification permission on Android 13 or higher for displaying synced lyrics in them.
 
-## Contact
+### Contact
 
 Feel free to mail me at <alexmercerind@gmail.com> or have a conversation at [Discord](https://discord.gg/2Rc3edFWd8).
 
-## Changes to Our Privacy Policy
+### Changes to Privacy Policy
 
 This privacy policy may be changed in future, as felt necessary. You are free to review these before any version updates.
 
 <hr>
 
-This privacy policy was last modified on September 19, 2022.
+This privacy policy was last modified on January 2, 2023.
