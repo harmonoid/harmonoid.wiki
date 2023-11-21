@@ -23,7 +23,7 @@ This is the privacy policy for version of [Harmonoid](https://github.com/harmono
     - Cached application settings.
     - Last application state _i.e._ volume, pitch, playlist, queue index etc.
 
-#### Network
+#### Internet
 
 - The only internet usage by the app is while retrieving the lyrics of currently playing track _i.e._ the audio file selected by the user for playback.
 - For retrieving the lyrics, the track's title, album & artist is sent, to which the lyrics are sent back as response from [the serverless function](https://harmonoid-lyrics.vercel.app/api/lyrics).
