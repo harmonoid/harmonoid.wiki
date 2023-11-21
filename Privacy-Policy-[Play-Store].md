@@ -3,7 +3,6 @@ This is the privacy policy for version of [Harmonoid](https://github.com/harmono
 ### User Data Collection
 
 [Harmonoid](https://github.com/harmonoid/harmonoid) does not collect or retain any user data.
-There is no such implementation inside project's source code that can be used to identify or track a particular user.
 
 ### Device Permissions
 
@@ -37,7 +36,7 @@ There is no such implementation inside project's source code that can be used to
 
 ### Contact
 
-Feel free to mail me at <alexmercerind@gmail.com> or have a conversation at [Discord](https://discord.gg/2Rc3edFWd8).
+<alexmercerind@gmail.com>
 
 ### Changes to Privacy Policy
 
@@ -45,4 +44,4 @@ This privacy policy may be changed in future, as felt necessary. You are free to
 
 <hr>
 
-This privacy policy was last modified on January 2, 2023.
+This privacy policy was last modified on November 21, 2023.
