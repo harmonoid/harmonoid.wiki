@@ -1,0 +1,1 @@
+Harmonoid does not collect user data or telemetry information.
