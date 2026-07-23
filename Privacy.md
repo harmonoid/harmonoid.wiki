@@ -5,8 +5,8 @@ There are two ways you can use Harmonoid:
 
 ## Anonymous
 
-No user data is collected.
+No user data is asked.
 
 ## Logged In
 
-Only email address is saved for the relevant app features.
+Only email address is asked for the relevant app features.
