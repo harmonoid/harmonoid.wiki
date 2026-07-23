@@ -1,4 +1,7 @@
-Harmonoid respects your privacy. There are two ways you can use Harmonoid:
+Harmonoid respects your privacy. There are no ads, analytics or telemetry.
+
+
+There are two ways you can use Harmonoid:
 
 ## Anonymous
 
@@ -6,4 +9,4 @@ No user data is collected.
 
 ## Logged In
 
-User email is collected for relevant app features.
+Only email address is saved for the relevant app features.
