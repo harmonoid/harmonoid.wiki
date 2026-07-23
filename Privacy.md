@@ -1,4 +1,4 @@
-There are two ways you can use Harmonoid:
+Harmonoid respects your privacy. There are two ways you can use Harmonoid:
 
 ## Anonymous
 
